@@ -1,0 +1,56 @@
+* {
+    font-family: Tahoma, sans-serif;
+}
+
+body {
+    background: #f4f4f4;
+    margin: 0;
+    height: 1500px;
+}
+
+#header-blog {
+    background: #1a237e;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+#navigasi-utama {
+    position: sticky;
+    top: 0;
+    background: #ffca28;
+    text-align: center;
+}
+
+#navigasi-utama ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 15px;
+}
+
+#navigasi-utama li {
+    display: inline;
+}
+
+#navigasi-utama a {
+    color: black;
+    text-decoration: none;
+    padding: 15px 20px;
+}
+
+#navigasi-utama a:hover {
+    background: white;
+}
+
+.artikel-konten {
+    margin-left: 100px;
+    margin-right: 100px;
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    margin-top: 30px;
+}
+
+.teks-rahasia {
+    visibility: hidden;
+}

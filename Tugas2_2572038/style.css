@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+*,*::before,
+*::after {
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+    font-family:'Nunito',sans-serif;
+}
+
+body {
+    background:#F5F6FA;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.kartu-produk {
+    position:relative;
+    width:260px;
+    background:#FFFFFF;
+    border-radius:16px;
+    overflow:hidden;
+    box-shadow:0 4px 20px rgba(0,0,0,0.10);
+}
+
+.kotak-gambar {
+    position:relative;
+    width:100%;
+    height:180px;
+    background:#C2D3F4;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:50px;
+}
+
+.label-diskon {
+    position:absolute;
+    top:12px;
+    left:12px;
+    background:#E63946;
+    color:white;
+    font-size:12px;
+    padding:4px 8px;
+    border-radius:6px;
+}
+
+.label-baru {
+    position:absolute;
+    top:12px;
+    right:12px;
+    background:#3B5BDB;
+    color:white;
+    font-size:12px;
+    padding:4px 8px;
+    border-radius:6px;
+}
+
+.badge-terjual {
+    position:absolute;
+    bottom:10px;
+    left:12px;
+    background:#333;
+    color:white;
+    font-size:11px;
+    padding:4px 8px;
+    border-radius:6px;
+}
+
+.info-produk {
+    padding:15px;
+}
+
+.nama-produk {
+    color:#1A1A2E;
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+.baris-harga {
+    overflow:hidden;
+    margin-bottom:10px;
+}
+
+.harga-diskon {
+    float:left;
+    color:#E63946;
+    font-weight:700;
+}
+
+.harga-asli {
+    float:left;
+    margin-left:8px;
+    text-decoration:line-through;
+    color:#AAAAAA;
+}
+
+.baris-rating {
+    overflow:hidden;
+    margin-bottom:14px;
+}
+
+.bintang {
+    float:left;
+    color:#F59E0B;
+}
+
+.jumlah-ulasan {
+    float:left;
+    margin-left:6px;
+    color:#AAAAAA;
+}
+
+.tombol-keranjang {
+    width:100%;
+    padding:10px;
+    background:#3B5BDB;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
